@@ -1,0 +1,9 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(admin|attendance|css|enrollment|grades|includes|js|principal|schedules|sections|settings|students|teachers|users)/(.+)$ $1_$2 [L]
+    RewriteRule ^images_(.+)$ images/$1 [L]
+    RewriteRule ^uploads_profile-pictures_([a-f0-9]{32}\.(jpg|png|webp))$ uploads/profile-pictures/$1 [L]
+    RewriteRule ^uploads_excuse-letters_([a-f0-9]{32}\.(jpg|png|webp))$ uploads/excuse-letters/$1 [L]
+</IfModule>
